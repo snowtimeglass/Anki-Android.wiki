@@ -1,34 +1,34 @@
-本書は、よくあるご質問をまとめたものです。
+このドキュメントは、よくあるご質問をまとめたものです。
 
 # AnkiDroidのインストール
 
 ### 最新版のAnkiDroidをインストールしたら、クラッシュするようになった。
 アプリケーションのアンインストールや再インストールで解決することが多いので、まずは試してみてください。それでも解決しない場合は、[バグレポートのヘルプページ](https://ankidroid.org/docs/help.html)を参照してください。
 
-また、https://github.com/ankidroid/Anki-Android/wiki/FAQ#i-dont-like-the-last-update-of-ankidroid-how-can-i-return-to-a-previous-version も参照してください。
+また、[AnkiDroidの最後のアップデートが気に入らないのですが、どうすれば以前のバージョンに戻せますか？](https://github.com/snowtimeglass/Anki-Android/wiki/FAQ#ankidroid%E3%81%AE%E6%9C%80%E5%BE%8C%E3%81%AE%E3%82%A2%E3%83%83%E3%83%97%E3%83%87%E3%83%BC%E3%83%88%E3%81%8C%E6%B0%97%E3%81%AB%E5%85%A5%E3%82%89%E3%81%AA%E3%81%84%E3%81%AE%E3%81%A7%E3%81%99%E3%81%8C%E3%81%A9%E3%81%86%E3%81%99%E3%82%8C%E3%81%B0%E4%BB%A5%E5%89%8D%E3%81%AE%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E3%81%AB%E6%88%BB%E3%81%9B%E3%81%BE%E3%81%99%E3%81%8B) も参照してください。
 
 ### Google PlayでAnkiDroidが見つかりません。アプリが制限されているのでしょうか？
 
-いいえ、AnkiDroidは制限されていません。インストールについては、[[インストールガイド|インストール]]を参照してください。
+いいえ、AnkiDroidは制限されていません。インストールについては、[[インストールガイド|Installation]]を参照してください。
 
 ### AnkiDroidの最後のアップデートが気に入らないのですが、どうすれば以前のバージョンに戻せますか？
 
-すべてのバージョンはAPKファイルとして提供されています。[[インストールガイド|インストール]]を参照してください。また、気になる点を[[お知らせ]](http://ankidroid.org/help.html)していただければ、修正するように努めます。
+すべてのバージョンはAPKファイルとして提供されています。[[インストールガイド|Installation]]を参照してください。また、気になる点を[お知らせ](http://ankidroid.org/help.html)していただければ、修正するように努めます。
 
-私たちの現在のリリースシリーズは2.15.xですが、問題が発生しており、私たちがあなたのための修正に取り組んでいる場合は、以前の安定版リリース2.14.6の「パラレル」バージョンをインストールすることができます。私たちは、あなたがここで見つける並列 "A"）サイドバイサイドをお勧めします： https://github.com/ankidroid/Anki-Android/releases/tag/v2.14.6
-
+私たちの現在のリリースシリーズは2.15.xですが、もし
+問題が発生しており、私たちがあなたのための修正に取り組んでいる場合は、以前の安定版リリース2.14.6の「パラレル」バージョンをインストールすることができます。[こちらのページ](https://github.com/ankidroid/Anki-Android/releases/tag/v2.14.6)にある「parallel A」を元のアプリと併存する形でインストールすることをお勧めします。
 ### Android Wear用のバージョンはありますか？
 はい、Android Wearに対応した[AnkiWear for AnkiDroid](https://github.com/wlky/AnkiDroid-Wear)というオープンソースのサードパーティアプリが存在します。
 
 ### バージョン1.xからのアップグレード方法を教えてください。
-AnkiDroidの1.xバージョン（2012年以降）からアップグレードする場合は、「1.xアップグレード手順」(http://android.stackexchange.com/questions/116414/how-to-upgrade-my-ankidroid-flashcards-from-1-x-to-2-0)をお読みください。
+AnkiDroidの1.xバージョン（2012年以降）からアップグレードする場合は、[1.xからのアップグレード手順](http://android.stackexchange.com/questions/116414/how-to-upgrade-my-ankidroid-flashcards-from-1-x-to-2-0)をお読みください。
 
 # AnkiDroidを使う
 ### マニュアルはありますか？
 はい、v2.3からはAnkiDroidのサイドドロワーにある「ヘルプ」項目をタップすると、お使いの端末でマニュアルが開きます。または、直接[こちら](http://ankidroid.org/manual.html)からも開くことができます。
 
 ### フラッシュカードの表と裏を入れ替えるにはどうしたらいいですか？
-AnkiDroidのユーザーマニュアル](http://ankidroid.org/manual.html#reverseCards)をご覧ください。
+AnkiDroidのユーザーマニュアルの[こちらの項目](http://ankidroid.org/manual.html#reverseCards)をご覧ください。
 
 ### 裏面だけを学習する方法を教えてください。
 リバースカードだけを学習するには、フィルタリングデッキを作成します。右上のメニューボタンをタップ > フィルター付きデッキを作成 > 名前を選択 > 検索 > 「deck:your_deck_name card:2」と入力します。
